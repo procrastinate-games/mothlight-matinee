@@ -1,8 +1,8 @@
 {
   "schema": "game-ai-usage/report@2",
-  "report_id": "23bf42aa-fc12-4c09-8cd6-6d3d7749af70",
-  "repo": "procrastinate-games/game-template",
-  "date": "2026-11-18",
+  "report_id": "9d77b2b2-c4af-474d-afc5-074a463ef68e",
+  "repo": "procrastinate-games/mothlight-matinee",
+  "date": "2026-12-25",
   "accuracy": "unknown",
   "models": [
     {

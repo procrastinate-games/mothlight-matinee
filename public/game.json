@@ -1,23 +1,24 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
-  "primaryCategory": "Casual",
+  "slug": "mothlight-matinee",
+  "status": "published",
+  "title": "Mothlight Matinee",
+  "shortDescription": "Dress a little moth for three acts and let the stars shine through.",
+  "description": "Give Pip a new pair of wings, collar and crown for each 30-second act. Follow the costume cues and line up the cutouts in the spotlight to reveal two stars. Can you earn all 1,200 points before the final bow?",
+  "primaryCategory": "Puzzle",
   "categories": [
+    "Puzzle",
     "Casual"
   ],
   "dimension": "2D",
   "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
+    "Tap or click one piece in each row, then choose Take the stage.",
+    "Use Up and Down to change rows, Left and Right to switch pieces, Enter to perform and Esc to pause."
   ],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
-  "accent": "lime",
+  "saveNote": "Your best score, language and sound preference are saved on this device.",
+  "coverAlt": "Pip the moth showing off blue moon wings and a rose crown under a theatre spotlight.",
+  "accent": "purple",
   "startQuery": "",
   "featured": false,
   "showSource": false,
@@ -25,5 +26,6 @@
     "desktop",
     "mobile"
   ],
-  "useCustomDomain": true
+  "useCustomDomain": true,
+  "lastModified": "2026-12-25"
 }
